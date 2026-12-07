@@ -1,5 +1,7 @@
 # Diseño del backend Java
 
+Java es un lenguaje de programación de alto nivel, orientado a objetos y multiplataforma, que permite desarrollar aplicaciones mediante la máquina virtual de Java (JVM).
+
 Archivo: `src/main/java/HelpDesk.java`. Es un servidor HTTP local sin frameworks externos. Una sola clase agrupa el modelo, las rutas, la validación, la persistencia y el servicio de archivos. Es una decisión de simplicidad educativa, no una arquitectura de producción.
 
 ## 1. Modelo de datos
