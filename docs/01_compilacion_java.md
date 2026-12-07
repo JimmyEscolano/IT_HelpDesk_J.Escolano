@@ -45,3 +45,8 @@ Tras modificar Java, detén el servidor, recompila y vuelve a ejecutar. Tras mod
 3. Cambia el texto de `System.out.println` en main. Comprueba que guardar el fuente no actualiza el bytecode; recompila y reinicia.
 4. Introduce temporalmente un error de sintaxis y observa el diagnóstico de javac. Deshaz el cambio.
 5. Ejecuta `git status --short --ignored` y comprueba que out/ se ignora.
+
+## 7. Comprobaciones
+1. Se lee y se comprueba el correcto funcionamiento de lo añadido
+2. Si es correcto. Se continua.
+3. Si es incorrecto. Se anota el error y se manda a revision
