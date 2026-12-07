@@ -7,6 +7,6 @@ Donde:
 
 ## ¿Qué queremos conseguir?
 
-## ¿Para cuándo?
+## ¿Para cuándo?    
 
 ## Issues asociadas

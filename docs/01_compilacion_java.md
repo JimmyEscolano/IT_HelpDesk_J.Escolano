@@ -6,6 +6,8 @@ Java es un lenguaje cuyo código fuente (`.java`) se compila normalmente a bytec
 ```text
 HelpDesk.java → javac → archivos .class → JVM → servidor HTTP
 ```
+El lenguaje de programación java es orientado a bjetos.
+
 
 El JDK incluye el compilador `javac`, el lanzador `java` y las herramientas y bibliotecas necesarias. La JVM es el entorno de ejecución del bytecode. Un entorno que solo permite ejecutar Java no necesariamente incluye el compilador.
 
@@ -45,3 +47,8 @@ Tras modificar Java, detén el servidor, recompila y vuelve a ejecutar. Tras mod
 3. Cambia el texto de `System.out.println` en main. Comprueba que guardar el fuente no actualiza el bytecode; recompila y reinicia.
 4. Introduce temporalmente un error de sintaxis y observa el diagnóstico de javac. Deshaz el cambio.
 5. Ejecuta `git status --short --ignored` y comprueba que out/ se ignora.
+
+## 7. Comprobaciones
+1. Se lee y se comprueba el correcto funcionamiento de lo añadido
+2. Si es correcto. Se continua.
+3. Si es incorrecto. Se anota el error y se manda a revision
