@@ -10,7 +10,7 @@ public class HelpDesk {
     static final Path DATA = Path.of("data", "tickets.tsv");
     static final Path WEB = Path.of("src/main/resources/web");
     static final Map<String, Ticket> tickets = new LinkedHashMap<>();
-    static final Set<String> priorities = Set.of("Baja", "Media", "Alta");
+    static final Set<String> priorities = Set.of("Reducida", "Moderada", "Elevada");
     static final Set<String> statuses = Set.of("Abierta", "En curso", "Resuelta");
     public static void main(String[] args) throws IOException {
         load();
